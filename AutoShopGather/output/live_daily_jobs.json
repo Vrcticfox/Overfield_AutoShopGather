@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "npcs": [
     {
       "npc_name": "아즈사",
@@ -8,17 +8,17 @@
         {
           "grid_id": 1,
           "pool_id": 2100001,
-          "pool_index": 200,
-          "item_id": 5013007,
-          "item_name": "간장 계란밥",
+          "pool_index": 201,
+          "item_id": 5013012,
+          "item_name": "사과파이",
           "nyang_coin_reward": 300
         },
         {
           "grid_id": 2,
           "pool_id": 2100003,
-          "pool_index": 206,
-          "item_id": 5012007,
-          "item_name": "슬라이스 고기",
+          "pool_index": 200,
+          "item_id": 5012001,
+          "item_name": "식초",
           "nyang_coin_reward": 200
         }
       ]
@@ -30,25 +30,25 @@
         {
           "grid_id": 1,
           "pool_id": 2100002,
-          "pool_index": 101,
-          "item_id": 5013001,
-          "item_name": "매콤새콤 미역무침",
-          "nyang_coin_reward": 350
+          "pool_index": 225,
+          "item_id": 5013032,
+          "item_name": "생강소스 꽁치구이",
+          "nyang_coin_reward": 600
         },
         {
           "grid_id": 2,
           "pool_id": 2100002,
-          "pool_index": 254,
-          "item_id": 5013062,
-          "item_name": "레몬 우럭구이",
-          "nyang_coin_reward": 600
+          "pool_index": 144,
+          "item_id": 5013052,
+          "item_name": "매콤 대구볶음",
+          "nyang_coin_reward": 350
         },
         {
           "grid_id": 3,
           "pool_id": 2100002,
-          "pool_index": 265,
-          "item_id": 5013073,
-          "item_name": "새우, 게 소금구이",
+          "pool_index": 259,
+          "item_id": 5013067,
+          "item_name": "해산물 크림수프",
           "nyang_coin_reward": 600
         }
       ]
@@ -60,26 +60,26 @@
         {
           "grid_id": 1,
           "pool_id": 2200001,
-          "pool_index": 216,
-          "item_id": 5033017,
-          "item_name": "신발 샘플",
+          "pool_index": 209,
+          "item_id": 5033010,
+          "item_name": "상의 샘플",
           "nyang_coin_reward": 800
         },
         {
           "grid_id": 2,
           "pool_id": 2200001,
-          "pool_index": 210,
-          "item_id": 5033011,
-          "item_name": "손목 커버 샘플",
-          "nyang_coin_reward": 800
+          "pool_index": 303,
+          "item_id": 5033004,
+          "item_name": "안경 샘플",
+          "nyang_coin_reward": 1000
         },
         {
           "grid_id": 3,
           "pool_id": 2200001,
-          "pool_index": 116,
-          "item_id": 5033017,
-          "item_name": "신발 샘플",
-          "nyang_coin_reward": 600
+          "pool_index": 309,
+          "item_id": 5033010,
+          "item_name": "상의 샘플",
+          "nyang_coin_reward": 1000
         }
       ]
     }
