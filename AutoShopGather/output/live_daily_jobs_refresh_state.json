@@ -1,10 +1,10 @@
 {
-  "detected_date": "2026-12-02",
-  "detected_at": "2026-12-02T00:00:34.901858+09:00",
-  "attempt": 7,
+  "detected_date": "2026-12-03",
+  "detected_at": "2026-12-03T00:00:21.709430+09:00",
+  "attempt": 5,
   "reason": "signature_changed",
-  "previous_signature": "[{\"item_name\":\"상의 샘플\",\"npc_name\":\"리처드\",\"nyang_coin_reward\":1000},{\"item_name\":\"외투 샘플\",\"npc_name\":\"리처드\",\"nyang_coin_reward\":1000},{\"item_name\":\"초커 샘플\",\"npc_name\":\"리처드\",\"nyang_coin_reward\":800},{\"item_name\":\"붕어 소금구이\",\"npc_name\":\"아야\",\"nyang_coin_reward\":600},{\"item_name\":\"순살 황새치 강정\",\"npc_name\":\"아야\",\"nyang_coin_reward\":800},{\"item_name\":\"크림 게살볶음\",\"npc_name\":\"아야\",\"nyang_coin_reward\":600},{\"item_name\":\"사과파이\",\"npc_name\":\"아즈사\",\"nyang_coin_reward\":300},{\"item_name\":\"후추\",\"npc_name\":\"아즈사\",\"nyang_coin_reward\":200}]",
-  "signature": "[{\"item_name\":\"바지 샘플\",\"npc_name\":\"리처드\",\"nyang_coin_reward\":600},{\"item_name\":\"치마 샘플\",\"npc_name\":\"리처드\",\"nyang_coin_reward\":600},{\"item_name\":\"파우치 샘플\",\"npc_name\":\"리처드\",\"nyang_coin_reward\":800},{\"item_name\":\"갯농어 국밥\",\"npc_name\":\"아야\",\"nyang_coin_reward\":800},{\"item_name\":\"노릇노릇 도루묵전\",\"npc_name\":\"아야\",\"nyang_coin_reward\":600},{\"item_name\":\"문어 숙회\",\"npc_name\":\"아야\",\"nyang_coin_reward\":600},{\"item_name\":\"면\",\"npc_name\":\"아즈사\",\"nyang_coin_reward\":350},{\"item_name\":\"사과파이\",\"npc_name\":\"아즈사\",\"nyang_coin_reward\":300}]",
+  "previous_signature": "[{\"item_name\":\"바지 샘플\",\"npc_name\":\"리처드\",\"nyang_coin_reward\":600},{\"item_name\":\"치마 샘플\",\"npc_name\":\"리처드\",\"nyang_coin_reward\":600},{\"item_name\":\"파우치 샘플\",\"npc_name\":\"리처드\",\"nyang_coin_reward\":800},{\"item_name\":\"갯농어 국밥\",\"npc_name\":\"아야\",\"nyang_coin_reward\":800},{\"item_name\":\"노릇노릇 도루묵전\",\"npc_name\":\"아야\",\"nyang_coin_reward\":600},{\"item_name\":\"문어 숙회\",\"npc_name\":\"아야\",\"nyang_coin_reward\":600},{\"item_name\":\"면\",\"npc_name\":\"아즈사\",\"nyang_coin_reward\":350},{\"item_name\":\"사과파이\",\"npc_name\":\"아즈사\",\"nyang_coin_reward\":300}]",
+  "signature": "[{\"item_name\":\"두건 샘플\",\"npc_name\":\"리처드\",\"nyang_coin_reward\":800},{\"item_name\":\"두건 샘플\",\"npc_name\":\"리처드\",\"nyang_coin_reward\":800},{\"item_name\":\"신발 샘플\",\"npc_name\":\"리처드\",\"nyang_coin_reward\":800},{\"item_name\":\"가물치 채소말이\",\"npc_name\":\"아야\",\"nyang_coin_reward\":600},{\"item_name\":\"담백한 삼치 조림\",\"npc_name\":\"아야\",\"nyang_coin_reward\":600},{\"item_name\":\"해산물 샐러드\",\"npc_name\":\"아야\",\"nyang_coin_reward\":800},{\"item_name\":\"버섯 구이\",\"npc_name\":\"아즈사\",\"nyang_coin_reward\":200},{\"item_name\":\"슬라이스 고기\",\"npc_name\":\"아즈사\",\"nyang_coin_reward\":200}]",
   "output_path": "/home/runner/work/Overfield_AutoShopGather/Overfield_AutoShopGather/AutoShopGather/output/live_daily_jobs.json",
-  "archive_path": "/home/runner/work/Overfield_AutoShopGather/Overfield_AutoShopGather/AutoShopGather/output/archive/live_daily_jobs_2026-12-02.json"
+  "archive_path": "/home/runner/work/Overfield_AutoShopGather/Overfield_AutoShopGather/AutoShopGather/output/archive/live_daily_jobs_2026-12-03.json"
 }
