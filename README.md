@@ -6,6 +6,9 @@
 [![](https://img.shields.io/badge/Made_With-Codex-white)](https://developers.openai.com/codex/ide)
 [![Refreshing Data Status](https://github.com/Vrcticfox/Overfield_AutoShopGather/actions/workflows/daily-jobs-refresh.yml/badge.svg)](https://github.com/Vrcticfox/Overfield_AutoShopGather/actions/workflows/daily-jobs-refresh.yml)
 
+> [!WARNING]
+> **No Longer Maintained:** With the original game shutting down, this repository is no longer maintained.
+
 Overfield Daily Shop Info Auto Gatherer
 
 Works watch action on every 23:55(KST), via cron-job.
